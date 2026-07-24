@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Apparel — Kenlisue Creations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ff5fa2;
+  --pink-soft:#ffd1e8;
+  --blue:#5fc9ff;
+  --blue-soft:#d1f0ff;
+  --yellow:#ffd95f;
+  --purple:#a06bff;
+  --cream:#fff9fb;
+  --ink:#3a2b3f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Baloo 2','Segoe UI',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.6;
+}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.15}
+
+/* NAV */
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:.5rem;
+  padding:1rem 6vw;
+  background:#fff;
+  position:sticky;top:0;z-index:10;
+  box-shadow:0 2px 18px rgba(255,95,162,.12);
+}
+.logo{
+  font-size:1.5rem;font-weight:800;
+  background:linear-gradient(90deg,var(--pink),var(--purple),var(--blue));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-decoration:none;
+}
+.nav-links{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav-links a{
+  text-decoration:none;font-weight:600;
+  padding:.4rem .9rem;border-radius:999px;transition:.2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--pink-soft);color:var(--pink)}
+
+/* HERO */
+.hero{
+  text-align:center;padding:5rem 6vw 4rem;
+  background:linear-gradient(135deg,var(--pink-soft),var(--blue-soft) 60%,#fff);
+}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:1rem}
+.hero p{font-size:1.2rem;max-width:640px;margin:0 auto 2rem}
+.cloud{font-size:1rem;letter-spacing:.3em;text-transform:uppercase;color:var(--purple);font-weight:700}
+
+/* BUTTONS */
+.btn{
+  display:inline-block;text-decoration:none;font-weight:700;
+  padding:.85rem 1.8rem;border-radius:999px;cursor:pointer;border:none;
+  background:linear-gradient(90deg,var(--pink),var(--purple));
+  color:#fff;box-shadow:0 8px 20px rgba(160,107,255,.3);transition:.2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:linear-gradient(90deg,var(--blue),var(--purple))}
+
+/* SECTIONS */
+.section{padding:4rem 6vw;max-width:1100px;margin:0 auto}
+.section h2{font-size:2rem;text-align:center;margin-bottom:.5rem}
+.section .sub{text-align:center;color:#8a7a90;margin-bottom:2.5rem}
+
+/* CARDS */
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{
+  background:#fff;border-radius:24px;padding:1.8rem;
+  box-shadow:0 10px 30px rgba(95,201,255,.15);
+  border:2px solid #fff;transition:.2s;text-align:center;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--pink-soft)}
+.card .emoji{font-size:2.6rem;display:block;margin-bottom:.6rem}
+.card h3{font-size:1.2rem;margin-bottom:.4rem}
+.card .price{display:inline-block;margin-top:.8rem;font-weight:800;color:var(--pink)}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-size:.7rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.6rem}
+
+/* FEATURE STRIP */
+.strip{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}
+.pill{background:#fff;border-radius:999px;padding:.6rem 1.2rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+
+/* FORM */
+.form{max-width:560px;margin:0 auto;background:#fff;padding:2rem;border-radius:24px;box-shadow:0 10px 30px rgba(160,107,255,.15)}
+.form label{display:block;font-weight:700;margin:1rem 0 .3rem}
+.form input,.form select,.form textarea{
+  width:100%;padding:.75rem 1rem;border:2px solid var(--blue-soft);
+  border-radius:14px;font-family:inherit;font-size:1rem;
+}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--pink)}
+.form .btn{margin-top:1.5rem;width:100%}
+
+/* CONTACT OPTIONS */
+.contact-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-bottom:2.5rem}
+.contact-grid a{
+  text-decoration:none;background:#fff;border-radius:18px;padding:1.4rem;text-align:center;
+  font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.06);transition:.2s;
+}
+.contact-grid a:hover{transform:translateY(-3px);background:var(--pink-soft)}
+.contact-grid .emoji{font-size:2rem;display:block;margin-bottom:.4rem}
+.contact-grid small{display:block;font-weight:500;color:#8a7a90;margin-top:.2rem}
+
+/* FOOTER */
+footer{text-align:center;padding:3rem 6vw;background:#fff;margin-top:2rem;color:#8a7a90}
+footer .logo{font-size:1.2rem;display:inline-block;margin-bottom:.5rem}
+.note{background:var(--yellow);color:var(--ink);text-align:center;padding:.6rem;font-size:.85rem;font-weight:600}
+
+</style>
+</head>
+<body>
+<div class="note">✨ Placeholder items & prices — edit to match what you offer ✨</div>
+<nav class="nav">
+  <a href="index.html" class="logo">Kenlisue Creations</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="cotton-candy.html">Cotton Candy</a>
+    <a href="apparel.html" class="active">Custom Apparel</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p class="cloud">Designed by you</p>
+  <h1>Custom Hats & T-Shirts 🧢👕</h1>
+  <p>Your names, colors, and designs on quality apparel. Great for families, teams, events, and gifts.</p>
+</header>
+
+<section class="section">
+  <h2>What we offer</h2>
+  <p class="sub">Tell us your vision — we bring it to life</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Headwear</span>
+      <span class="emoji">🧢</span>
+      <h3>Custom Hats</h3>
+      <p>Embroidered or printed caps and beanies with your name, logo, or design.</p>
+      <span class="price">from $X</span>
+    </div>
+    <div class="card">
+      <span class="tag">Tees</span>
+      <span class="emoji">👕</span>
+      <h3>Custom T-Shirts</h3>
+      <p>Soft, comfy shirts in kids' and adult sizes with your custom print.</p>
+      <span class="price">from $X</span>
+    </div>
+    <div class="card">
+      <span class="tag">Sets</span>
+      <span class="emoji">👨‍👩‍👧‍👦</span>
+      <h3>Matching Sets</h3>
+      <p>Coordinated hats and shirts for families, teams, and events.</p>
+      <span class="price">from $X</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>How it works</h2>
+  <p class="sub">Simple, from idea to doorstep</p>
+  <div class="grid">
+    <div class="card"><span class="emoji">1️⃣</span><h3>Share your idea</h3><p>Send your design, text, colors, and sizes.</p></div>
+    <div class="card"><span class="emoji">2️⃣</span><h3>Approve a mockup</h3><p>We confirm the look before making it.</p></div>
+    <div class="card"><span class="emoji">3️⃣</span><h3>We make it</h3><p>Your custom pieces are crafted with care.</p></div>
+    <div class="card"><span class="emoji">4️⃣</span><h3>Pickup or delivery</h3><p>Arrange the handoff and enjoy!</p></div>
+  </div>
+  <div style="text-align:center;margin-top:2.5rem">
+    <a href="contact.html" class="btn">Start a custom order</a>
+  </div>
+</section>
+
+<footer>
+  <a href="index.html" class="logo">Kenlisue Creations</a>
+  <p>Cotton candy & custom apparel · Made just for you</p>
+</footer>
+</body>
+</html>
