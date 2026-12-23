@@ -18,7 +18,7 @@ window.SHOP = {
     email: "",
     phone: "",
     instagram: "",
-    facebook: ""
+    facebook: "https://www.facebook.com/profile.php?id=61591629547293"
   },
 
   products: [
