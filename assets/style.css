@@ -1,4 +1,6 @@
-@font-face{font-family:"Shrikhand";src:url(fonts/shrikhand-latin-400-normal.woff2) format("woff2");font-display:swap}
+/* Bebas Neue and Caveat Brush match the booth banner */
+@font-face{font-family:"Bebas Neue";src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Caveat Brush";src:url(fonts/caveat-brush-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Yellowtail";src:url(fonts/yellowtail-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Libre Caslon Text";src:url(fonts/libre-caslon-text-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
@@ -9,7 +11,7 @@
   --sky:#cfe9f5;
   --birch:#efd4a2;
   --leather:#87481f;
-  --char:#2b1712;        /* laser-burnt edge */
+  --char:#1b1315;
   --soft:#6b514a;
   --line:#e6d3d6;
   --berry:#a81f5c;
@@ -22,9 +24,9 @@ html{scroll-behavior:smooth}
 body{font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--char);background:#fff;overflow-wrap:break-word}
 img,svg{display:block;max-width:100%}
 a{color:var(--berry);text-underline-offset:.2em}
-h1,h2{font-family:"Shrikhand",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
-h1{font-size:clamp(2.8rem,7.4vw,5.6rem)}
-h2{font-size:clamp(1.9rem,3.8vw,2.9rem)}
+h1,h2{font-family:"Bebas Neue","Arial Narrow",sans-serif;font-weight:400;line-height:.98;letter-spacing:.012em;text-wrap:balance}
+h1{font-size:clamp(3.9rem,9.6vw,7.6rem)}
+h2{font-size:clamp(2.4rem,4.4vw,3.5rem)}
 h3{font-size:1.25rem;line-height:1.3;font-weight:700}
 p{max-width:62ch;text-wrap:pretty}
 :focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:4px}
@@ -34,7 +36,9 @@ p{max-width:62ch;text-wrap:pretty}
 
 /* header */
 .top{display:flex;align-items:center;gap:1.5rem;padding-block:.9rem;background:#fff;position:sticky;top:0;z-index:10;border-bottom:2px solid var(--char)}
-.mark{font-family:"Shrikhand",Georgia,serif;font-size:1.4rem;line-height:1.2;color:var(--char);text-decoration:none;margin-right:auto;white-space:nowrap}
+.mark{display:inline-flex;align-items:center;gap:.3rem;margin-right:auto;text-decoration:none;white-space:nowrap}
+.mark b{font:400 1.9rem/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--char);padding-top:.12em}
+.mark i{font:400 1.35rem/1 "Caveat Brush",cursive;color:#ff8fc0;background:var(--char);padding:.16em .45em .22em;border-radius:.5em .25em .55em .3em/.3em .6em .3em .55em;transform:rotate(-2deg)}
 .links{display:flex;gap:1.4rem;list-style:none}
 .links a{color:var(--char);text-decoration:none;font-weight:600;padding:.4rem 0;border-bottom:3px solid transparent;white-space:nowrap}
 .links a:hover{border-color:var(--pink)}
@@ -67,7 +71,7 @@ p{max-width:62ch;text-wrap:pretty}
 
 /* page heads */
 .head{padding-block:clamp(2.2rem,5vw,4rem);background:var(--blush)}
-.head h1{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+.head h1{font-size:clamp(3.2rem,6.6vw,5.4rem)}
 .head p{font-size:1.15rem;margin-top:1rem;max-width:52ch}
 .head.leather{background:var(--pink)}.head.wood{background:var(--birch)}.head.sky{background:var(--sky)}
 
@@ -81,12 +85,12 @@ p{max-width:62ch;text-wrap:pretty}
 .offer .pic{flex:1;display:grid;place-items:center;min-height:13rem;padding:1.5rem}
 .offer .pic svg{width:min(100%,17rem)}
 .offer .txt{padding:0 1.5rem 1.6rem}
-.offer h3{font:400 1.7rem/1.15 "Shrikhand",Georgia,serif}
+.offer h3{font:400 2.1rem/1.1 "Bebas Neue","Arial Narrow",sans-serif}
 .offer:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
 .offer.lead{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;background:var(--leather);color:#fff}
 .offer.lead img{width:100%;height:100%;max-height:27rem;object-fit:cover}
 .offer.lead .txt{align-self:center;padding:2rem clamp(1.5rem,4vw,3.5rem)}
-.offer.lead h3{font-size:clamp(1.9rem,3.6vw,2.8rem);margin-bottom:.7rem}
+.offer.lead h3{font-size:clamp(2.5rem,4.4vw,3.6rem);margin-bottom:.7rem}
 .offer.w{background:var(--birch)}.offer.a{background:var(--blush)}.offer.c{background:var(--sky)}
 
 /* photos */
@@ -101,14 +105,15 @@ figcaption{margin-top:.6rem;color:var(--soft);font-size:.98rem}
 .showcase img{width:100%;height:auto;border-radius:14px}
 .showcase p{margin-top:1rem;font-size:1.12rem}
 
-.reel{display:flex;flex-wrap:wrap;gap:1.5rem clamp(1.5rem,5vw,5rem);align-items:center}
+.reel{display:grid;grid-template-columns:267px minmax(0,1.35fr) minmax(0,1fr);gap:1.25rem clamp(1.25rem,3vw,2.5rem);align-items:center}
 .reel iframe{border:0;border-radius:14px;background:var(--blush);max-width:100%}
+.reel img{width:100%;height:476px;object-fit:cover;border-radius:14px}
 .reel p{margin-top:.8rem}
 
 /* how it works */
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:2rem}
 .steps li{counter-increment:s;border-top:2px dashed var(--leather);padding-top:1.1rem}
-.steps li::before{content:counter(s);font:400 2.2rem/1 "Shrikhand",Georgia,serif;color:var(--leather);display:block;margin-bottom:.6rem}
+.steps li::before{content:counter(s);font:400 2.8rem/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--leather);display:block;margin-bottom:.6rem}
 .steps p{margin-top:.3rem;color:var(--soft)}
 
 /* products */
@@ -144,7 +149,7 @@ input[type=number]{max-width:7rem}
 .sheet{margin:auto;width:min(56rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 1.5rem);border:2px solid var(--char);border-radius:16px;padding:clamp(1.1rem,3vw,2rem);color:var(--char);overflow:auto}
 .sheet::backdrop{background:rgba(43,23,18,.6)}
 .sheet-head{display:flex;justify-content:space-between;gap:1rem;align-items:start;margin-bottom:1.3rem}
-.sheet-head h2{font-size:1.9rem}
+.sheet-head h2{font-size:2.4rem}
 
 /* order page */
 .order-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
@@ -158,7 +163,7 @@ input[type=number]{max-width:7rem}
 .item-side input{width:5.5rem}
 .sum{display:flex;justify-content:space-between;gap:1rem;font-size:1.25rem;font-weight:700;padding-block:1.2rem}
 .panel{background:var(--blush);border-radius:16px;padding:clamp(1.2rem,3vw,2.2rem)}
-.panel h2{font-size:1.9rem;margin-bottom:1.2rem}
+.panel h2{font-size:2.4rem;margin-bottom:1.2rem}
 .panel fieldset{border:0}
 .panel legend{font-weight:600}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
@@ -172,7 +177,7 @@ input[type=number]{max-width:7rem}
 .ways span{display:block;color:var(--soft)}
 
 /* flavors */
-.flavors{list-style:none;display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:1.6rem;font:400 clamp(1.4rem,3vw,2.1rem)/1.2 "Shrikhand",Georgia,serif}
+.flavors{list-style:none;display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:1.6rem;font:400 clamp(1.8rem,3.6vw,2.7rem)/1.1 "Bebas Neue","Arial Narrow",sans-serif}
 
 /* closing band and footer */
 .band{background:var(--char);color:#fff;padding-block:clamp(2.5rem,5vw,4rem);display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
@@ -194,6 +199,7 @@ input[type=number]{max-width:7rem}
   [data-cart]{order:0}.menu-btn{order:1}.links{order:2}
   .stage{order:-1;width:min(100%,25rem);justify-self:center}
   .offer.lead img{max-height:19rem}
+  .reel{grid-template-columns:minmax(0,1fr)}.reel img{height:auto}
   .offers,.steps{grid-template-columns:minmax(0,1fr)}
   .offer .pic{min-height:10rem}
 }
@@ -202,7 +208,9 @@ input[type=number]{max-width:7rem}
   .shop-photos figure:first-child{grid-row:auto}
   .shop-photos figure:first-child img{max-height:26rem}
   .top{padding-inline:1.15rem}
-  .top .mark{font-size:1.08rem;flex:1 1 0;min-width:0;white-space:normal}
+  .top .mark{flex:1 1 0;min-width:0;flex-direction:column;align-items:flex-start;gap:0}
+  .top .mark b{font-size:1.65rem}
+  .top .mark i{font-size:1.05rem;margin:-.15rem 0 0 .5rem}
   .showcase{grid-template-columns:minmax(0,1fr)}
   .top .btn.small{padding-inline:.8rem}
   .hero{padding-top:1.8rem}
