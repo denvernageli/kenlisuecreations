@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cotton candy | Kenlisue Creations</title>
-<meta name="description" content="Cotton candy in bags, tubs and party packs, with your own label.">
-<meta property="og:title" content="Cotton candy | Kenlisue Creations">
-<meta property="og:description" content="Cotton candy in bags, tubs and party packs, with your own label.">
-<meta property="og:image" content="https://kenlisuecreations.netlify.app/assets/img/leather-bag-allie.jpg">
+<title>Cotton candy booth for events | Kenlisue Creations</title>
+<meta name="description" content="Ask Kenlisue Creations to bring a cotton candy booth to your event.">
+<meta property="og:title" content="Cotton candy booth for events | Kenlisue Creations">
+<meta property="og:description" content="Ask Kenlisue Creations to bring a cotton candy booth to your event.">
+<meta property="og:image" content="https://kenlisuecreations.netlify.app/assets/img/booth.jpg">
 <meta name="theme-color" content="#1b1315">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,22 +33,36 @@
 
 <main id="main">
 <section class="head sky wrap">
-  <h1>Cotton candy</h1>
-  <p>Pick your flavor and how you want it packed. We can add a name, date or theme to the label.</p>
+  <h1>Cotton candy at your event</h1>
+  <p>We bring the machine and spin it at our booth. Tell us about your event and we will let you know if we can make it.</p>
 </section>
-<section class="section wrap">
-  <h2>Bags, tubs and party packs</h2>
-  <div class="grid" data-products="candy"><noscript><p>Turn on JavaScript to see items and order, or <a href="/contact">send us a message</a>.</p></noscript></div>
-</section>
-<section class="section wrap" style="padding-top:0">
-  <h2>Flavors</h2>
-  <ul class="flavors">
-    <li style="color:#b3213f">Strawberry</li><li style="color:#1f6aa8">Blue Raspberry</li><li style="color:#6b3a9c">Grape</li><li style="color:#8a6500">Lemonade</li><li style="color:#b34a18">Peach</li><li style="color:#a81f5c">Rainbow Mix</li>
-  </ul>
-</section>
-<section class="band wrap">
-  <h2>Don't see it? Ask us.</h2>
-  <a class="btn" href="/contact">Send a message</a>
+<section class="section wrap order-grid">
+  <div class="booth">
+    <img src="/assets/img/booth.jpg" width="939" height="826" alt="Kenlisue Creations banner and a pink cotton candy machine under a white canopy">
+    <p>Cotton candy is for events only right now. We are not selling it by the bag.</p>
+  </div>
+  <form class="panel options" name="event" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="event">
+    <input type="hidden" name="subject" value="New cotton candy booth request">
+    <p class="trap" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <h2>Ask about your date</h2>
+    <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+    <div class="two">
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="field"><label for="kind">What kind of event is it?</label><input id="kind" name="event-type" type="text" maxlength="80" aria-describedby="kind-hint" required><small id="kind-hint">For example, a birthday, school carnival or craft fair</small></div>
+    <div class="two">
+      <div class="field"><label for="date">Event date</label><input id="date" name="event-date" type="date" required></div>
+      <div class="field"><label for="time">Time (optional)</label><input id="time" name="event-time" type="text" maxlength="60" autocomplete="off"></div>
+    </div>
+    <div class="field"><label for="place">Where is it?</label><input id="place" name="location" type="text" maxlength="160" aria-describedby="place-hint" required><small id="place-hint">City or address</small></div>
+    <div class="field"><label for="guests">About how many people? (optional)</label><input id="guests" name="guests" type="text" maxlength="40" autocomplete="off"></div>
+    <div class="field"><label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea></div>
+    <button class="btn" type="submit" style="justify-self:start">Send request</button>
+    <p class="fine">Sending this does not book the date. We will reply by email first.</p>
+    <p class="status" role="alert"></p>
+  </form>
 </section>
 </main>
 

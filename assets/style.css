@@ -176,8 +176,9 @@ input[type=number]{max-width:7rem}
 .ways{list-style:none;display:grid;gap:.8rem;margin-bottom:2rem}
 .ways span{display:block;color:var(--soft)}
 
-/* flavors */
-.flavors{list-style:none;display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:1.6rem;font:400 clamp(1.8rem,3.6vw,2.7rem)/1.1 "Bebas Neue","Arial Narrow",sans-serif}
+/* cotton candy booth */
+.booth img{width:100%;height:auto;border-radius:14px}
+.booth p{margin-top:1rem;font-size:1.12rem}
 
 /* closing band and footer */
 .band{background:var(--char);color:#fff;padding-block:clamp(2.5rem,5vw,4rem);display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}

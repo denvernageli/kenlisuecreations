@@ -107,33 +107,6 @@ window.SHOP = {
         { name: "Who is it for?", type: "text", max: 80, required: true },
         { name: "Sizes, colors and design", type: "textarea", max: 1500, required: true }
       ]
-    },
-
-    // Cotton candy
-    {
-      id: "candy-bag", group: "candy", name: "Single bag", price: null, art: "candybag",
-      blurb: "One serving. Good for favors and handouts.",
-      fields: [
-        { name: "Flavor", type: "select", options: ["Strawberry", "Blue Raspberry", "Grape", "Lemonade", "Peach", "Rainbow Mix"] },
-        { name: "Label text (optional)", type: "text", max: 60 }
-      ]
-    },
-    {
-      id: "candy-tub", group: "candy", name: "Keepsake tub", price: null, art: "candytub",
-      blurb: "A resealable tub that keeps it fluffy longer.",
-      fields: [
-        { name: "Flavor", type: "select", options: ["Strawberry", "Blue Raspberry", "Grape", "Lemonade", "Peach", "Rainbow Mix"] },
-        { name: "Label text (optional)", type: "text", max: 60 }
-      ]
-    },
-    {
-      id: "candy-party", group: "candy", name: "Party pack", price: null, art: "candyparty",
-      blurb: "A big batch for a party, wedding or fundraiser.",
-      fields: [
-        { name: "Flavors", type: "text", max: 120, required: true },
-        { name: "How many servings?", type: "text", max: 40, required: true },
-        { name: "Label text (optional)", type: "text", max: 60 }
-      ]
     }
   ]
 };

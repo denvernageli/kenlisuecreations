@@ -111,17 +111,13 @@
   /* ---------- small drawings for items without a photo ---------- */
   var S = 'stroke="#2b1712" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
   function svg(body) { return '<svg viewBox="0 0 240 180" aria-hidden="true">' + body + "</svg>"; }
-  function puff(c) { return '<path d="M78 100c-26-4-26-40 0-42 2-28 40-34 52-14 24-10 46 12 34 32 18 14 4 40-18 34-14 16-52 14-68-10Z" fill="' + c + '" ' + S + "/>"; }
   var TEE = '<path d="M84 40 48 62l14 32 18-8v64h80V86l18 8 14-32-36-22c-8 16-64 16-72 0Z" fill="#cfe9f5" ' + S + "/>";
   var CAP = '<path d="M66 112c-4-46 22-70 54-70s58 24 54 70Z" fill="#f3a6c6" ' + S + '/><path d="M58 112c30-14 94-14 124 0 12 8 14 20 8 24-36-14-104-14-140 0-6-4-4-16 8-24Z" fill="#fff" ' + S + "/>";
   var ART = {
     tee: svg(TEE + '<path d="M104 96h32M110 110h20" ' + S + "/>"),
     cap: svg(CAP + '<path d="M104 86h32" ' + S + "/>"),
     set: svg('<g transform="translate(-34 26) scale(.85)">' + TEE + '</g><g transform="translate(92 -2) scale(.68)">' + CAP + "</g>"),
-    idea: svg('<path d="M40 60h160v84H40z" fill="#efd4a2" ' + S + '/><path d="M58 84c30-10 60 8 124-4M58 120c40 8 70-10 124 2" fill="none" stroke="#c79a5b" stroke-width="3"/><path d="m92 118 58-76 16 12-58 76-22 8Z" fill="#f3a6c6" ' + S + "/>"),
-    candybag: svg('<path d="M66 44h108l-8 116H74Z" fill="#fff" ' + S + '/><g transform="translate(18 40) scale(.84)">' + puff("#f3a6c6") + '</g><path d="M66 44 84 22h72l18 22Z" fill="#cfe9f5" ' + S + "/>"),
-    candytub: svg('<g transform="translate(0 -12)">' + puff("#a9d8ee") + '</g><path d="M66 84h108l-10 76H76Z" fill="#fff" ' + S + '/><path d="M58 76h124v16H58z" fill="#f3a6c6" ' + S + "/>"),
-    candyparty: svg('<g transform="translate(-34 -10) scale(.9)">' + puff("#f3a6c6") + '</g><g transform="translate(46 -10) scale(.9)">' + puff("#a9d8ee") + '</g><path d="M44 96h152v62H44z" fill="#fff" ' + S + '/><path d="M120 96v62" ' + S + "/>")
+    idea: svg('<path d="M40 60h160v84H40z" fill="#efd4a2" ' + S + '/><path d="M58 84c30-10 60 8 124-4M58 120c40 8 70-10 124 2" fill="none" stroke="#c79a5b" stroke-width="3"/><path d="m92 118 58-76 16 12-58 76-22 8Z" fill="#f3a6c6" ' + S + "/>")
   };
 
   /* ---------- product options ---------- */
@@ -267,6 +263,17 @@
   if (message) wireForm(message, function () {}, function () {
     message.replaceWith(h("div", { class: "panel done", role: "status" }, [h("h2", {}, "Message sent"), h("p", {}, "Thanks for writing. We will reply to the email you gave us.")]));
   });
+
+  var booking = document.querySelector("form[name=event]");
+  if (booking) {
+    var now = new Date();
+    booking.elements["event-date"].min = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+    wireForm(booking, function () {}, function () {
+      var note = h("div", { class: "panel done", role: "status", tabindex: "-1" }, [h("h2", {}, "Request sent"), h("p", {}, "Thanks for asking us. We will check the date and reply to the email you gave us.")]);
+      booking.replaceWith(note);
+      note.focus();
+    });
+  }
 
   /* ---------- order page ---------- */
   var page = document.querySelector("[data-order]");
