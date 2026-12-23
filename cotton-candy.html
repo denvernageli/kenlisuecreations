@@ -2,193 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cotton Candy — Kenlisue Creations</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --pink:#ff5fa2;
-  --pink-soft:#ffd1e8;
-  --blue:#5fc9ff;
-  --blue-soft:#d1f0ff;
-  --yellow:#ffd95f;
-  --purple:#a06bff;
-  --cream:#fff9fb;
-  --ink:#3a2b3f;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:'Baloo 2','Segoe UI',system-ui,sans-serif;
-  color:var(--ink);
-  background:var(--cream);
-  line-height:1.6;
-}
-a{color:inherit}
-h1,h2,h3{font-weight:800;line-height:1.15}
-
-/* NAV */
-.nav{
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:.5rem;
-  padding:1rem 6vw;
-  background:#fff;
-  position:sticky;top:0;z-index:10;
-  box-shadow:0 2px 18px rgba(255,95,162,.12);
-}
-.logo{
-  font-size:1.5rem;font-weight:800;
-  background:linear-gradient(90deg,var(--pink),var(--purple),var(--blue));
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  text-decoration:none;
-}
-.nav-links{display:flex;gap:.4rem;flex-wrap:wrap}
-.nav-links a{
-  text-decoration:none;font-weight:600;
-  padding:.4rem .9rem;border-radius:999px;transition:.2s;
-}
-.nav-links a:hover,.nav-links a.active{background:var(--pink-soft);color:var(--pink)}
-
-/* HERO */
-.hero{
-  text-align:center;padding:5rem 6vw 4rem;
-  background:linear-gradient(135deg,var(--pink-soft),var(--blue-soft) 60%,#fff);
-}
-.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:1rem}
-.hero p{font-size:1.2rem;max-width:640px;margin:0 auto 2rem}
-.cloud{font-size:1rem;letter-spacing:.3em;text-transform:uppercase;color:var(--purple);font-weight:700}
-
-/* BUTTONS */
-.btn{
-  display:inline-block;text-decoration:none;font-weight:700;
-  padding:.85rem 1.8rem;border-radius:999px;cursor:pointer;border:none;
-  background:linear-gradient(90deg,var(--pink),var(--purple));
-  color:#fff;box-shadow:0 8px 20px rgba(160,107,255,.3);transition:.2s;
-}
-.btn:hover{transform:translateY(-2px)}
-.btn.alt{background:linear-gradient(90deg,var(--blue),var(--purple))}
-
-/* SECTIONS */
-.section{padding:4rem 6vw;max-width:1100px;margin:0 auto}
-.section h2{font-size:2rem;text-align:center;margin-bottom:.5rem}
-.section .sub{text-align:center;color:#8a7a90;margin-bottom:2.5rem}
-
-/* CARDS */
-.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{
-  background:#fff;border-radius:24px;padding:1.8rem;
-  box-shadow:0 10px 30px rgba(95,201,255,.15);
-  border:2px solid #fff;transition:.2s;text-align:center;
-}
-.card:hover{transform:translateY(-4px);border-color:var(--pink-soft)}
-.card .emoji{font-size:2.6rem;display:block;margin-bottom:.6rem}
-.card h3{font-size:1.2rem;margin-bottom:.4rem}
-.card .price{display:inline-block;margin-top:.8rem;font-weight:800;color:var(--pink)}
-.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-size:.7rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.6rem}
-
-/* FEATURE STRIP */
-.strip{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}
-.pill{background:#fff;border-radius:999px;padding:.6rem 1.2rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.05)}
-
-/* FORM */
-.form{max-width:560px;margin:0 auto;background:#fff;padding:2rem;border-radius:24px;box-shadow:0 10px 30px rgba(160,107,255,.15)}
-.form label{display:block;font-weight:700;margin:1rem 0 .3rem}
-.form input,.form select,.form textarea{
-  width:100%;padding:.75rem 1rem;border:2px solid var(--blue-soft);
-  border-radius:14px;font-family:inherit;font-size:1rem;
-}
-.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--pink)}
-.form .btn{margin-top:1.5rem;width:100%}
-
-/* CONTACT OPTIONS */
-.contact-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-bottom:2.5rem}
-.contact-grid a{
-  text-decoration:none;background:#fff;border-radius:18px;padding:1.4rem;text-align:center;
-  font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.06);transition:.2s;
-}
-.contact-grid a:hover{transform:translateY(-3px);background:var(--pink-soft)}
-.contact-grid .emoji{font-size:2rem;display:block;margin-bottom:.4rem}
-.contact-grid small{display:block;font-weight:500;color:#8a7a90;margin-top:.2rem}
-
-/* FOOTER */
-footer{text-align:center;padding:3rem 6vw;background:#fff;margin-top:2rem;color:#8a7a90}
-footer .logo{font-size:1.2rem;display:inline-block;margin-bottom:.5rem}
-.note{background:var(--yellow);color:var(--ink);text-align:center;padding:.6rem;font-size:.85rem;font-weight:600}
-
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cotton candy | Kenlisue Creations</title>
+<meta name="description" content="Cotton candy in bags, tubs and party packs, with your own label.">
+<meta property="og:title" content="Cotton candy | Kenlisue Creations">
+<meta property="og:description" content="Cotton candy in bags, tubs and party packs, with your own label.">
+<meta property="og:image" content="https://kenlisuecreations.netlify.app/assets/img/leather-bag-allie.jpg">
+<meta name="theme-color" content="#f3a6c6">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="/assets/shop-config.js" defer></script>
+<script src="/assets/shop.js" defer></script>
 </head>
 <body>
-<div class="note">✨ Placeholder flavors, sizes & prices — edit to match your real menu ✨</div>
-<nav class="nav">
-  <a class='logo' href='/'>Kenlisue Creations</a>
-  <div class="nav-links">
-    <a href='/'>Home</a>
-    <a class='active' href='/cotton-candy'>Cotton Candy</a>
-    <a href='/apparel'>Custom Apparel</a>
-    <a href='/contact'>Contact</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <p class="cloud">Spun fresh</p>
-  <h1>Gourmet Cotton Candy 🍭</h1>
-  <p>Light, fluffy, and bursting with flavor. Pick your favorites and your packaging — we handle the sweet part.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="mark" href="/">Kenlisue Creations</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <a class="btn small" href="/order" data-cart>Order<span data-count></span></a>
+  <ul class="links" id="links">
+    <li><a href="/patches">Leather patches</a></li>
+    <li><a href="/wood">Wood</a></li>
+    <li><a href="/apparel">Apparel</a></li>
+    <li><a href="/cotton-candy" aria-current="page">Cotton candy</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
 </header>
 
-<section class="section">
+<main id="main">
+<section class="head sky wrap">
+  <h1>Cotton candy</h1>
+  <p>Pick your flavor and how you want it packed. We can add a name, date or theme to the label.</p>
+</section>
+<section class="section wrap">
+  <h2>Bags, tubs and party packs</h2>
+  <div class="grid" data-products="candy"><noscript><p>Turn on JavaScript to see items and order, or <a href="/contact">send us a message</a>.</p></noscript></div>
+</section>
+<section class="section wrap" style="padding-top:0">
   <h2>Flavors</h2>
-  <p class="sub">Mix and match your favorites</p>
-  <div class="grid">
-    <div class="card"><span class="emoji">🍓</span><h3>Strawberry</h3><p>Classic sweet and fruity.</p></div>
-    <div class="card"><span class="emoji">🫐</span><h3>Blue Raspberry</h3><p>Tangy and bright.</p></div>
-    <div class="card"><span class="emoji">🍇</span><h3>Grape</h3><p>Bold and juicy.</p></div>
-    <div class="card"><span class="emoji">🍋</span><h3>Lemonade</h3><p>Zesty and refreshing.</p></div>
-    <div class="card"><span class="emoji">🍑</span><h3>Peach</h3><p>Soft and summery.</p></div>
-    <div class="card"><span class="emoji">🌈</span><h3>Rainbow Mix</h3><p>A little bit of everything.</p></div>
-  </div>
+  <ul class="flavors">
+    <li style="color:#b3213f">Strawberry</li><li style="color:#1f6aa8">Blue Raspberry</li><li style="color:#6b3a9c">Grape</li><li style="color:#8a6500">Lemonade</li><li style="color:#b34a18">Peach</li><li style="color:#a81f5c">Rainbow Mix</li>
+  </ul>
 </section>
-
-<section class="section">
-  <h2>Packaging options</h2>
-  <p class="sub">However you want to share the sweetness</p>
-  <div class="grid">
-    <div class="card">
-      <span class="tag">Party favor</span>
-      <span class="emoji">🎁</span>
-      <h3>Individual Bags</h3>
-      <p>Single-serving bags, perfect as favors or handouts.</p>
-      <span class="price">$X each</span>
-    </div>
-    <div class="card">
-      <span class="tag">Most popular</span>
-      <span class="emoji">🫙</span>
-      <h3>Keepsake Tubs</h3>
-      <p>Resealable tubs that keep it fluffy longer.</p>
-      <span class="price">$X each</span>
-    </div>
-    <div class="card">
-      <span class="tag">Events</span>
-      <span class="emoji">📦</span>
-      <h3>Bulk / Party Packs</h3>
-      <p>Big batches for parties, weddings, and fundraisers.</p>
-      <span class="price">from $X</span>
-    </div>
-    <div class="card">
-      <span class="tag">Custom</span>
-      <span class="emoji">🏷️</span>
-      <h3>Personalized Labels</h3>
-      <p>Add names, dates, or a theme to any package.</p>
-      <span class="price">+$X</span>
-    </div>
-  </div>
-  <div style="text-align:center;margin-top:2.5rem">
-    <a class='btn' href='/contact'>Order cotton candy</a>
-  </div>
+<section class="band wrap">
+  <h2>Don't see it? Ask us.</h2>
+  <a class="btn" href="/contact">Send a message</a>
 </section>
+</main>
 
-<footer>
-  <a class='logo' href='/'>Kenlisue Creations</a>
-  <p>Cotton candy & custom apparel · Made just for you</p>
+<footer class="foot wrap">
+  <a class="mark" href="/">Kenlisue Creations</a>
+  <ul data-contact hidden></ul>
+  <p>Family made, one order at a time.</p>
 </footer>
 </body>
 </html>
