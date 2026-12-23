@@ -227,10 +227,10 @@
     if (c.email) links.push(["Email", c.email, "mailto:" + c.email]);
     if (c.phone) links.push(["Text or call", c.phone, "sms:" + c.phone.replace(/[^\d+]/g, "")]);
     if (c.instagram) links.push(["Instagram", "@" + c.instagram.replace(/^@/, ""), "https://instagram.com/" + c.instagram.replace(/^@/, "")]);
-    if (c.facebook) links.push(["Facebook", "Kenlisue Creations", c.facebook]);
+    if (c.facebook) links.push([null, "Find us on Facebook", c.facebook]);
     document.querySelectorAll("[data-contact]").forEach(function (box) {
       box.replaceChildren.apply(box, links.map(function (l) {
-        return h("li", {}, [h("span", {}, l[0]), h("a", { href: l[2] }, l[1])]);
+        return h("li", {}, [l[0] ? h("span", {}, l[0]) : null, h("a", { href: l[2] }, l[1])]);
       }));
       box.hidden = !links.length;
     });

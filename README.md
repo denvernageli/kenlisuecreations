@@ -15,3 +15,5 @@ Edit `assets/shop-config.js`. The notes at the top explain each setting.
 3. The website cannot see Venmo. Before making an order, check that the payment arrived, matches the order number and is for the right amount.
 
 To get orders by email, add an address in Netlify under **Forms > Submission notifications**.
+
+Netlify can mark a real order as spam, and those do not send an email. Check **Spam submissions** under the order form now and then.
