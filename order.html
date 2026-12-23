@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your order | Kenlisue Creations</title>
+<meta name="description" content="Review your order, send it to us and pay with Venmo.">
+<meta property="og:title" content="Your order | Kenlisue Creations">
+<meta property="og:description" content="Review your order, send it to us and pay with Venmo.">
+<meta property="og:image" content="https://kenlisuecreations.netlify.app/assets/img/leather-bag-allie.jpg">
+<meta name="theme-color" content="#1b1315">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="/assets/shop-config.js" defer></script>
+<script src="/assets/shop.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="mark" href="/" aria-label="Kenlisue Creations"><b>Kenlisue</b><i>Creations</i></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <a class="btn small" href="/order" data-cart>Order<span data-count></span></a>
+  <ul class="links" id="links">
+    <li><a href="/patches">Leather patches</a></li>
+    <li><a href="/wood">Wood</a></li>
+    <li><a href="/apparel">Apparel</a></li>
+    <li><a href="/cotton-candy">Cotton candy</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+</header>
+
+<main id="main">
+<div class="section wrap" data-order>
+  <h1 style="font-size:clamp(3.2rem,6.6vw,5rem);margin-bottom:1.5rem">Your order</h1>
+  <noscript><p>Ordering needs JavaScript. You can <a href="/contact">send us a message</a> instead.</p></noscript>
+  <div data-empty hidden>
+    <p style="margin-bottom:1.5rem">Nothing here yet. Add something and it will show up on this page.</p>
+    <a class="btn" href="/patches">Design a patch hat</a>
+  </div>
+  <div class="order-grid" data-full hidden>
+    <div>
+      <h2>Items</h2>
+      <ul class="items" data-items></ul>
+      <p class="sum"><span>Total</span><span data-total></span></p>
+    </div>
+    <div class="panel">
+      <h2>Your details</h2>
+      <form name="order" method="POST" enctype="multipart/form-data" data-netlify="true" data-netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="order">
+        <input type="hidden" name="subject" value="New website order">
+        <input type="hidden" name="order-number">
+        <input type="hidden" name="items">
+        <input type="hidden" name="total">
+        <input type="hidden" name="payment">
+        <p class="trap" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="two">
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <fieldset class="seg"><legend>How would you like to get it?</legend>
+          <label><input type="radio" name="handoff" value="Pickup" checked> Pickup</label>
+          <label><input type="radio" name="handoff" value="Delivery"> Delivery</label>
+        </fieldset>
+        <div class="field"><label for="needed">Needed by (optional)</label><input id="needed" name="needed-by" type="date"></div>
+        <div class="field"><label for="picture">Logo or picture (optional)</label><input id="picture" name="picture" type="file" accept="image/*,.pdf,.svg" aria-describedby="pic-hint"><small id="pic-hint">One file, up to 7 MB</small></div>
+        <div class="field"><label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea></div>
+        <p data-plan></p>
+        <button class="btn" type="submit">Send order</button>
+        <p class="status" role="alert"></p>
+      </form>
+    </div>
+  </div>
+  <div class="panel done" data-sent hidden></div>
+</div>
+</main>
+
+<footer class="foot wrap">
+  <a class="mark" href="/" aria-label="Kenlisue Creations"><b>Kenlisue</b><i>Creations</i></a>
+  <ul data-contact hidden></ul>
+  <p>Family made, one order at a time.</p>
+</footer>
+</body>
+</html>
